@@ -1,0 +1,14 @@
+{
+  "name": "ui-pottery",
+  "displayName": "UI Pottery",
+  "description": "Project-scoped workflow-routing plugin for human-natural React/Bun/TS/shadcn/ui-sdk/Zod UI components (init, throw, glaze, compose, graduate) with turn.stop isolation, ATOM-01..ATOM-13 AST linting, and docs-from-code registry/token generation.",
+  "version": "0.1.0",
+  "author": "Mackenzie Bowes (mackenzie@mackenziebowes.com)",
+  "suggestedPrompts": [
+    "Run /ui-pottery init to check stack readiness and wire atom linting + registry/token scripts",
+    "Run /ui-pottery throw to build a new atom or molecule under ATOM-01..ATOM-13",
+    "Run /ui-pottery glaze to layer tactile motion and sensory feedback onto an existing component",
+    "Run /ui-pottery compose to build a screen from the auto-generated component registry",
+    "Run /ui-pottery graduate to extract shared utilities across **/utils/* and regenerate registry.md"
+  ]
+}
