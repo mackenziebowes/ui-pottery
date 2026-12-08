@@ -48,7 +48,7 @@ Inspect `<project>/package.json`, lockfiles, and config files to verify **all 7 
    "pottery:tokens": "bun scripts/gen-tokens.ts",
    "pottery:storybook": "bun scripts/pottery-storybook.ts"
    ```
-3. Ensure `<project>/.agents/plugins.json` registers this plugin path (`/home/mpb/dev/products/mbsi/agent-tools/plugins/ui-pottery`) so sessions in that repo load `ui-pottery` automatically.
+3. Ensure `<project>/.agents/plugins.json` registers this plugin path (`<path-to-ui-pottery>`) so sessions in that repo load `ui-pottery` automatically.
 4. Ensure the atoms root directory exists (default `src/components/atoms`).
 5. Update `<Artifact Directory Path>/ui-pottery-state.json`:
    ```json

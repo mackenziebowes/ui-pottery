@@ -9,7 +9,7 @@ Mount `ui-pottery` **per UI project** via `<repo>/.agents/plugins.json` (do not 
 ```json
 {
   "plugins": [
-    "/home/mpb/dev/products/mbsi/agent-tools/plugins/ui-pottery"
+    "<path-to-ui-pottery>"
   ]
 }
 ```
